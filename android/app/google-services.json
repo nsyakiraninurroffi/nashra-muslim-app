@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "632644203880",
+    "project_id": "nashra-muslim-app-2026",
+    "storage_bucket": "nashra-muslim-app-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:632644203880:android:85145476564746777e92dd",
+        "android_client_info": {
+          "package_name": "com.example.muslim_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTrog05M0O0k4yigtTGHMSt1WToY-kS_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
